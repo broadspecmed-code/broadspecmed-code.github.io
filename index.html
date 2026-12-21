@@ -80,7 +80,6 @@
     #contactDevModal:not(.hidden),
     #globalSearchOverlay:not(.hidden),
     #settingsModal:not(.hidden),
-    #playReviewModal:not(.hidden),
     #filterTreeDrawer:not(.hidden),
     #calendarExportModal:not(.hidden) {
       animation: ehBackdropIn 150ms ease-out both;
@@ -90,7 +89,6 @@
     #contactDevModal:not(.hidden) > div,
     #globalSearchOverlay:not(.hidden) > div,
     #settingsModal:not(.hidden) > div,
-    #playReviewModal:not(.hidden) > div,
     #filterTreeDrawer:not(.hidden) > div,
     #calendarExportModal:not(.hidden) > div {
       animation: ehModalIn 190ms cubic-bezier(0.22, 1, 0.36, 1) both;
@@ -114,7 +112,6 @@
       #contactDevModal:not(.hidden),
       #globalSearchOverlay:not(.hidden),
       #settingsModal:not(.hidden),
-      #playReviewModal:not(.hidden),
       #filterTreeDrawer:not(.hidden),
       #calendarExportModal:not(.hidden),
       #externalLinkModal:not(.hidden) > div,
@@ -122,7 +119,6 @@
       #contactDevModal:not(.hidden) > div,
       #globalSearchOverlay:not(.hidden) > div,
       #settingsModal:not(.hidden) > div,
-      #playReviewModal:not(.hidden) > div,
       #filterTreeDrawer:not(.hidden) > div,
       #calendarExportModal:not(.hidden) > div,
       details[open] > *:not(summary) {
@@ -148,7 +144,7 @@
       </button>
 
       <!-- Desktop Tabs -->
-      <nav id="desktopNav" class="pointer-events-auto hidden md:flex items-center gap-1 bg-slate-100/95 dark:bg-slate-800/95 backdrop-blur-md p-1 rounded-xl shadow-sm transition-all duration-200" aria-label="Primary">
+      <nav id="desktopNav" class="pointer-events-auto hidden md:flex items-center gap-1 bg-slate-100/70 dark:bg-slate-800/70 backdrop-blur-lg p-1 rounded-xl shadow-sm transition-all duration-200" aria-label="Primary">
         <button type="button" data-tab="home" aria-selected="true" class="tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors">Home</button>
         <button type="button" data-tab="explore" aria-selected="false" class="tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors">Explore</button>
         <button type="button" data-tab="aps" aria-selected="false" class="tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors">APS</button>
@@ -159,16 +155,16 @@
 
       <!-- Right Controls: Search, Filters, Settings -->
       <div class="pointer-events-auto flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-        <button id="headerSearchBtn" type="button" aria-label="Search EduHub" class="relative min-w-[44px] min-h-[44px] px-2.5 sm:px-3 py-2.5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-800/95 backdrop-blur-md hover:bg-slate-100 dark:hover:bg-slate-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200 shadow-sm">
+        <button id="headerSearchBtn" type="button" aria-label="Search EduHub" class="relative min-w-[44px] min-h-[44px] px-2.5 sm:px-3 py-2.5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/70 backdrop-blur-lg hover:bg-white/85 dark:hover:bg-slate-700/85 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200 shadow-sm">
           <i data-lucide="search" class="w-4 h-4 text-brand-600 dark:text-teal-400"></i>
           <span class="hidden sm:inline">Search</span>
         </button>
-        <button id="headerFilterTreeBtn" type="button" aria-label="Open Filter Tree" class="relative min-w-[44px] min-h-[44px] px-3 py-2.5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-800/95 backdrop-blur-md hover:bg-slate-100 dark:hover:bg-slate-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200 shadow-sm">
+        <button id="headerFilterTreeBtn" type="button" aria-label="Open Filter Tree" class="relative min-w-[44px] min-h-[44px] px-3 py-2.5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/70 backdrop-blur-lg hover:bg-white/85 dark:hover:bg-slate-700/85 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200 shadow-sm">
           <i data-lucide="sliders-horizontal" class="w-4 h-4 text-brand-600 dark:text-teal-400"></i>
           <span class="hidden sm:inline">Filters</span>
           <span id="headerFilterBadge" class="hidden px-1.5 py-0.2 rounded-full bg-brand-600 text-white text-[10px] font-extrabold">0</span>
         </button>
-        <button id="headerMenuBtn" type="button" aria-label="Open Menu" class="relative min-w-[44px] min-h-[44px] px-2.5 sm:px-3 py-2.5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-800/95 backdrop-blur-md hover:bg-slate-100 dark:hover:bg-slate-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200 shadow-sm">
+        <button id="headerMenuBtn" type="button" aria-label="Open Menu" class="relative min-w-[44px] min-h-[44px] px-2.5 sm:px-3 py-2.5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/70 backdrop-blur-lg hover:bg-white/85 dark:hover:bg-slate-700/85 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200 shadow-sm">
           <i data-lucide="menu" class="w-4 h-4 text-slate-700 dark:text-slate-200"></i>
           <span class="hidden sm:inline">Menu</span>
           <span id="settingsNotifDot" class="hidden absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-900"></span>
@@ -941,15 +937,18 @@
         </div>
 
         <!-- Banner Ad Slot (hidden until a live ad creative fills this slot) -->
-        <aside id="detailAdBannerSlot" data-ad-slot="detail_bottom_banner" data-ad-loaded="false" aria-label="Advertisement" class="mt-2 min-h-[90px] rounded-2xl border border-dashed border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-slate-900/40 flex items-center justify-center text-[11px] font-medium text-slate-400 dark:text-slate-600">Ad Space</aside>
+        <aside id="detailAdBannerSlot" data-ad-slot="detail_bottom_banner" data-ad-loaded="false" aria-label="Advertisement" class="hidden pt-2 pb-4 flex justify-center"></aside>
       </div>
     </div>
   </div>
 
   <!-- ==================== EXTERNAL LINK CONFIRMATION MODAL (U06) ==================== -->
   <div id="externalLinkModal" class="hidden fixed inset-0 z-[60] bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
-      <div class="flex items-center gap-2.5">
+    <div class="relative bg-white dark:bg-slate-900 rounded-3xl max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <button type="button" id="closeExternalLinkXBtn" aria-label="Close" class="absolute top-4 right-4 p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div class="flex items-center gap-2.5 pr-8">
         <div class="w-10 h-10 rounded-xl bg-teal-50 dark:bg-teal-950 text-brand-600 dark:text-teal-400 flex items-center justify-center">
           <i data-lucide="external-link" class="w-5 h-5"></i>
         </div>
@@ -1112,7 +1111,7 @@
         </div>
 
         <!-- Banner Ad Slot (hidden until a live ad creative fills this slot) -->
-        <aside id="nbtAdBannerSlot" data-ad-slot="nbt_bottom_banner" data-ad-loaded="false" aria-label="Advertisement" class="mt-2 min-h-[90px] rounded-2xl border border-dashed border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-slate-900/40 flex items-center justify-center text-[11px] font-medium text-slate-400 dark:text-slate-600">Ad Space</aside>
+        <aside id="nbtAdBannerSlot" data-ad-slot="nbt_bottom_banner" data-ad-loaded="false" aria-label="Advertisement" class="hidden pt-2 pb-4 flex justify-center"></aside>
       </div>
     </div>
   </div>
@@ -1231,40 +1230,6 @@
     </div>
   </div>
 
-  <!-- Google Play Store Review Prompt Modal (Shown After 3 Sessions) -->
-  <div id="playReviewModal" class="hidden fixed inset-0 z-[60] bg-slate-950/65 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 w-full max-w-sm shadow-2xl p-6 text-center space-y-4">
-      <div class="w-12 h-12 rounded-2xl bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800 text-amber-500 flex items-center justify-center mx-auto">
-        <i data-lucide="star" class="w-6 h-6 fill-current"></i>
-      </div>
-      <div class="space-y-1">
-        <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Enjoying EduHub ZA?</h3>
-        <p class="text-xs text-mutedlight dark:text-muteddark leading-relaxed">
-          If EduHub is helping with your post-matric applications or bursary search, a quick review on Google Play helps other South African learners find it.
-        </p>
-      </div>
-      <div class="flex items-center justify-center gap-1 text-amber-400">
-        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-      </div>
-      <div class="space-y-2 pt-1">
-        <button id="reviewRateNowBtn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition-colors shadow-sm">
-          Rate on Google Play
-        </button>
-        <div class="grid grid-cols-2 gap-2">
-          <button id="reviewLaterBtn" type="button" class="py-2 px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-            Maybe Later
-          </button>
-          <button id="reviewDismissBtn" type="button" class="py-2 px-3 rounded-xl text-xs font-semibold text-mutedlight dark:text-muteddark hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-            No Thanks
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- Jump to Top Floating Button (Fades in/out on scroll) -->
   <button id="jumpToTopBtn" type="button" aria-label="Jump to top" class="fixed bottom-20 md:bottom-6 right-4 sm:right-6 z-[70] w-11 h-11 rounded-full bg-brand-600 hover:bg-brand-700 text-white shadow-lg border border-teal-500/40 flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-200">
@@ -2128,6 +2093,45 @@
     function openDetailModal(kind, id) {
       let item = null;
       if (kind === 'institution') item = EDUHUB_DATA.institutions.find(x => x.id === id);
+      if (kind === 'institution' && id === 'portal_cao_late') {
+        const caoMembers = (EDUHUB_DATA.institutions || []).filter(x => x && x.lateApplication && x.lateApplication.groupedPortal === 'cao');
+        const names = caoMembers.length ? caoMembers.map(i => i.shortName || i.name).join(', ') : 'DUT, UNIZULU, UKZN';
+        item = {
+          id: 'portal_cao_late',
+          name: `Central Applications Office (CAO) — ${names}`,
+          shortName: 'CAO',
+          type: 'UNIVERSITIES',
+          province: 'KWAZULU_NATAL',
+          city: 'KwaZulu-Natal (1 application = up to 6 choices)',
+          minAps: 0,
+          applicationFee: 'CAO Late Fee (covers up to 6 KZN choices)',
+          nsfasAccredited: true,
+          website: 'https://www.cao.ac.za/',
+          applicationPortalUrl: 'https://www.cao.ac.za/',
+          contactEmail: 'enquiries@cao.ac.za',
+          phone: '+27 (0)31 268 4444',
+          campuses: caoMembers.map(i => `${i.name} (${i.city})`),
+          description: 'The Central Applications Office (CAO) processes first-time undergraduate and late applications for KwaZulu-Natal public universities (DUT, UNIZULU, UKZN, MUT) and participating KZN private institutions using a single online application for up to 6 programme choices.',
+          lateApplication: {
+            status: 'OPEN_NOW',
+            badge: 'Open Now • CAO Late',
+            route: 'Central Portal (cao.ac.za)',
+            openDate: '1 Nov 2026',
+            closeDate: '31 Dec 2026 (DUT) / Subject to space (UNIZULU & UKZN)',
+            windowText: 'Opens: 1 Nov 2026 • Closes: 31 Dec 2026 (DUT) / Subject to space',
+            note: 'Apply once via cao.ac.za for up to 6 KZN choices across DUT (new programmes until 31 Dec 2026), UNIZULU, and UKZN (selected programmes with space; Medicine & closed selection excluded).'
+          },
+          faculties: caoMembers.map(m => ({
+            name: m.name,
+            description: (m.lateApplication && m.lateApplication.note) || m.description || '',
+            minAps: m.minAps || 0,
+            requiresNbt: false,
+            mathPrereq: (m.lateApplication && m.lateApplication.windowText) || 'Verify programme requirements on cao.ac.za',
+            degrees: (m.popularProgrammes || []).slice(0, 4)
+          }))
+        };
+      }
+
       else if (kind === 'funding') item = EDUHUB_DATA.funding.find(x => x.id === id);
       if (!item) return;
 
@@ -2784,7 +2788,10 @@
 
     function buildLatestOpeningsFeed(useFilters = false) {
       const refIso = getReferenceIsoDate();
-      const ft = useFilters ? (state.filterTree || getDefaultFilterTree()) : getDefaultFilterTree();
+      const ft = useFilters
+        ? (state.filterTree || getDefaultFilterTree())
+        : { ...getDefaultFilterTree(), statuses: ['OPEN', 'ROLLING'] };
+      const allowedStatuses = useFilters ? ft.statuses : ['OPEN', 'ROLLING'];
       const allMatches = [];
 
       // 1. Funding / Bursaries
@@ -2792,14 +2799,15 @@
         for (const f of EDUHUB_DATA.funding) {
           if (ft.fundTypes && ft.fundTypes.length && !ft.fundTypes.includes(f.type)) continue;
           const st = computeDeadlineStatus(f.closingDate, f.openingDate, !!f.isRolling);
-          if (!matchesStatusBucket(st.code, ft.statuses)) continue;
+          if (!matchesStatusBucket(st.code, allowedStatuses)) continue;
+          const effOpen = f.openingDate && f.openingDate <= refIso ? f.openingDate : null;
           allMatches.push({
             kind: 'funding',
             item: f,
             status: st,
-            sortOpen: f.openingDate || (f.isRolling ? '1900-01-01' : '0000-00-00'),
+            sortOpen: effOpen || (f.isRolling ? '1900-01-01' : '0000-00-00'),
             sortClose: f.closingDate || '9999-99-99',
-            hasDate: f.openingDate ? 2 : (f.closingDate ? 1 : 0)
+            hasDate: effOpen ? 2 : (f.closingDate ? 1 : 0)
           });
         }
       }
@@ -2812,14 +2820,20 @@
           if (ft.nsfasOnly && !inst.nsfasAccredited) continue;
           if (ft.freeAppOnly && !/r0|free/i.test(inst.applicationFee || '')) continue;
           const st = computeDeadlineStatus(inst.closingDate, inst.openingDate, !!inst.isRolling, inst.lateApplication);
-          if (!matchesStatusBucket(st.code, ft.statuses)) continue;
+          if (!matchesStatusBucket(st.code, allowedStatuses)) continue;
+          const lateOpenIso = st.isLate && inst.lateApplication ? parseNbtDisplayToIso(inst.lateApplication.openDate) : null;
+          const lateCloseIso = st.isLate && inst.lateApplication ? parseNbtDisplayToIso(inst.lateApplication.closeDate) : null;
+          const effOpen = (lateOpenIso && lateOpenIso <= refIso)
+            ? lateOpenIso
+            : (inst.openingDate && inst.openingDate <= refIso ? inst.openingDate : null);
+          const effClose = lateCloseIso || (inst.closingDate && inst.closingDate >= refIso ? inst.closingDate : '9999-99-99');
           allMatches.push({
             kind: 'institution',
             item: inst,
             status: st,
-            sortOpen: inst.openingDate || (inst.isRolling ? '1900-01-01' : '0000-00-00'),
-            sortClose: inst.closingDate || '9999-99-99',
-            hasDate: inst.openingDate ? 2 : (inst.closingDate ? 1 : 0)
+            sortOpen: effOpen || (inst.isRolling ? '1900-01-01' : '0000-00-00'),
+            sortClose: effClose,
+            hasDate: effOpen ? 2 : (effClose !== '9999-99-99' ? 1 : 0)
           });
         }
       }
@@ -2830,19 +2844,20 @@
           const regIso = parseNbtDisplayToIso(s.regClose);
           if (!regIso) continue;
           const st = computeDeadlineStatus(regIso, null, false);
-          if (!matchesStatusBucket(st.code, ft.statuses)) continue;
+          if (!matchesStatusBucket(st.code, allowedStatuses)) continue;
+          const nbtOpenIso = s.openingDate || parseNbtDisplayToIso(s.regOpen) || null;
           allMatches.push({
             kind: 'nbt',
             item: s,
             status: st,
-            sortOpen: refIso,
+            sortOpen: nbtOpenIso || '0000-00-00',
             sortClose: regIso,
-            hasDate: 2
+            hasDate: nbtOpenIso ? 2 : 1
           });
         }
       }
 
-      // Newest listing at the top by default
+      // Enforce latest posting first (position 1 = most recently opened), then earliest closing date
       allMatches.sort((a, b) => {
         if (a.hasDate !== b.hasDate) return b.hasDate - a.hasDate;
         if (a.sortOpen !== b.sortOpen) return b.sortOpen.localeCompare(a.sortOpen);
@@ -3224,24 +3239,6 @@
       }).join('');
     }
 
-    // ==================== PLAY STORE REVIEW PROMPT (AFTER 3 SESSIONS) ====================
-    function maybePromptPlayReview() {
-      // Increment session counter on each app open
-      state.sessionCount = (Number(state.sessionCount) || 0) + 1;
-      saveState();
-
-      // After 3 sessions, gently prompt for Play Store review
-      const targetSession = Number(state.reviewNextSession) || 3;
-      if (state.reviewPromptStatus === 'pending' && state.sessionCount >= targetSession) {
-        setTimeout(() => {
-          const revModal = document.getElementById('playReviewModal');
-          if (revModal && document.querySelectorAll('#detailModal:not(.hidden), #settingsModal:not(.hidden), #privacyModal:not(.hidden)').length === 0) {
-            revModal.classList.remove('hidden');
-            if (window.lucide) lucide.createIcons();
-          }
-        }, 2200);
-      }
-    }
 
     
     function getVerifiedLateInstitutions() {
@@ -3295,7 +3292,7 @@
         : 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200';
       if (isList) {
         return `
-          <div ${inst.isPortalCard ? `data-ext-portal-name="${escapeHtml(inst.name)}" data-ext-portal-url="${escapeHtml(inst.applicationPortalUrl)}"` : `data-open-kind="institution" data-open-id="${inst.id}"`} tabindex="0" role="button" class="clickable-card group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-brand-600 dark:hover:border-teal-400 p-3.5 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col gap-2">
+          <div data-open-kind="institution" data-open-id="${inst.id}" tabindex="0" role="button" class="clickable-card group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-brand-600 dark:hover:border-teal-400 p-3.5 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col gap-2">
             <div class="flex items-start justify-between gap-3">
               <div class="flex items-start gap-2.5 min-w-0">
                 <div class="w-9 h-9 rounded-xl ${vis.bg} flex items-center justify-center shrink-0"><i data-lucide="${vis.icon}" class="w-4 h-4"></i></div>
@@ -3321,7 +3318,7 @@
         `;
       }
       return `
-        <div ${inst.isPortalCard ? `data-ext-portal-name="${escapeHtml(inst.name)}" data-ext-portal-url="${escapeHtml(inst.applicationPortalUrl)}"` : `data-open-kind="institution" data-open-id="${inst.id}"`} tabindex="0" role="button" class="clickable-card group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-brand-600 dark:hover:border-teal-400 p-3.5 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col justify-between gap-2.5">
+        <div data-open-kind="institution" data-open-id="${inst.id}" tabindex="0" role="button" class="clickable-card group bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-brand-600 dark:hover:border-teal-400 p-3.5 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col justify-between gap-2.5">
           <div class="space-y-2">
             <div class="flex items-start justify-between gap-2">
               <div class="flex items-center gap-2 min-w-0">
@@ -4485,7 +4482,7 @@ Sent via EduHub ZA (myeduhub.co.za)`;
       });
 
       // Tap outside any open modal (or press Escape) to close it
-      ['detailModal', 'externalLinkModal', 'privacyModal', 'contactDevModal', 'nbtSessionModal', 'calendarExportModal', 'settingsModal', 'playReviewModal', 'filterTreeDrawer', 'globalSearchOverlay', 'sideMenuDrawer', 'aboutModal', 'howToUseModal'].forEach(mid => {
+      ['detailModal', 'externalLinkModal', 'privacyModal', 'contactDevModal', 'nbtSessionModal', 'calendarExportModal', 'settingsModal', 'filterTreeDrawer', 'globalSearchOverlay', 'sideMenuDrawer', 'aboutModal', 'howToUseModal'].forEach(mid => {
         const el = document.getElementById(mid);
         if (!el) return;
         el.addEventListener('click', e => {
@@ -4498,7 +4495,7 @@ Sent via EduHub ZA (myeduhub.co.za)`;
       document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
           closeGlobalSearch();
-          ['detailModal', 'externalLinkModal', 'privacyModal', 'contactDevModal', 'nbtSessionModal', 'calendarExportModal', 'settingsModal', 'playReviewModal', 'filterTreeDrawer'].forEach(mid => {
+          ['detailModal', 'externalLinkModal', 'privacyModal', 'contactDevModal', 'nbtSessionModal', 'calendarExportModal', 'settingsModal', 'filterTreeDrawer'].forEach(mid => {
             const el = document.getElementById(mid);
             if (el) el.classList.add('hidden');
           });
@@ -4855,24 +4852,6 @@ ${body}`;
       renderNbt();
       renderSaved();
 
-      // Play Store Review Prompt listeners
-      document.getElementById('reviewRateNowBtn').addEventListener('click', () => {
-        state.reviewPromptStatus = 'rated';
-        saveState();
-        document.getElementById('playReviewModal').classList.add('hidden');
-        window.open(PLAY_STORE_URL, '_blank', 'noopener,noreferrer');
-        showToast('Thank you for supporting EduHub ZA!');
-      });
-      document.getElementById('reviewLaterBtn').addEventListener('click', () => {
-        state.reviewNextSession = (Number(state.sessionCount) || 3) + 3;
-        saveState();
-        document.getElementById('playReviewModal').classList.add('hidden');
-      });
-      document.getElementById('reviewDismissBtn').addEventListener('click', () => {
-        state.reviewPromptStatus = 'dismissed';
-        saveState();
-        document.getElementById('playReviewModal').classList.add('hidden');
-      });
 
       // Top bar transparency while scrolling (floating logo + buttons) & Jump-to-Top fade
       const jumpBtn = document.getElementById('jumpToTopBtn');
@@ -4912,6 +4891,11 @@ ${body}`;
       ['closeHowToUseModalBtn', 'closeHowToUseFooterBtn'].forEach(btnId => {
         const b = document.getElementById(btnId);
         if (b) b.addEventListener('click', () => document.getElementById('howToUseModal').classList.add('hidden'));
+      });
+      const closeExtX = document.getElementById('closeExternalLinkXBtn');
+      if (closeExtX) closeExtX.addEventListener('click', () => {
+        document.getElementById('externalLinkModal').classList.add('hidden');
+        if (typeof pendingExternalUrl !== 'undefined') pendingExternalUrl = null;
       });
       const menuAboutBtn = document.getElementById('menuAboutBtn');
       if (menuAboutBtn) menuAboutBtn.addEventListener('click', () => {
@@ -4968,13 +4952,13 @@ ${body}`;
           topNavHeader.classList.toggle('pointer-events-none', scrolled);
         }
         if (brandHomeBtnEl) {
-          brandHomeBtnEl.classList.toggle('bg-white/90', scrolled);
-          brandHomeBtnEl.classList.toggle('dark:bg-slate-900/90', scrolled);
-          brandHomeBtnEl.classList.toggle('backdrop-blur-md', scrolled);
+          brandHomeBtnEl.classList.toggle('bg-white/70', scrolled);
+          brandHomeBtnEl.classList.toggle('dark:bg-slate-900/70', scrolled);
+          brandHomeBtnEl.classList.toggle('backdrop-blur-lg', scrolled);
           brandHomeBtnEl.classList.toggle('shadow-md', scrolled);
           brandHomeBtnEl.classList.toggle('border', scrolled);
-          brandHomeBtnEl.classList.toggle('border-slate-200/80', scrolled);
-          brandHomeBtnEl.classList.toggle('dark:border-slate-700/80', scrolled);
+          brandHomeBtnEl.classList.toggle('border-slate-200/70', scrolled);
+          brandHomeBtnEl.classList.toggle('dark:border-slate-700/70', scrolled);
         }
         [headerSearchBtnEl, headerFilterBtnEl, settingsMenuBtnEl].forEach(btn => {
           if (!btn) return;
@@ -5152,7 +5136,6 @@ ${body}`;
         if (window.lucide) lucide.createIcons();
       });
       syncListViewToggleUi();
-      maybePromptPlayReview();
       if (window.lucide) lucide.createIcons();
     }
 
