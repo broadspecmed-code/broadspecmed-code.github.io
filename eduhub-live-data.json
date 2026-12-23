@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.21-v6",
+  "version": "2026.12.23-v7",
   "updatedAt": "2026-12-17T18:25:00+02:00",
   "institutions": [
     {
@@ -461,7 +461,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Premier centre of technological innovation in the central region of South Africa.",
+      "description": "University of technology serving central South Africa, offering career-focused diplomas and degrees.",
       "popularProgrammes": [
         "Biomedical Technology",
         "Electrical Engineering",
@@ -613,7 +613,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Top research-intensive university globally recognized for engineering, mining, business, and health sciences.",
+      "description": "Top research-intensive university known for engineering, mining, business, and health sciences.",
       "popularProgrammes": [
         "MBBCh (Medicine)",
         "BSc Computer Science",
@@ -639,7 +639,7 @@
         },
         {
           "name": "Faculty of Science",
-          "description": "Cutting-edge computational theory, artificial intelligence, mathematical sciences, and biotechnology.",
+          "description": "Computer science, AI, mathematical sciences, and biotechnology.",
           "minAps": 44,
           "requiresNbt": true,
           "nbtNote": "Science NBT (AQL & MAT) is required for Faculty of Science programmes including Computer Science. Write by 31 October 2026 (2027 intake).",
@@ -653,7 +653,7 @@
         },
         {
           "name": "Faculty of Engineering & the Built Environment",
-          "description": "Premier Washington Accord accredited engineering programmes in mining, mechanical, electrical, and aeronautical engineering.",
+          "description": "Washington Accord-accredited engineering degrees in mining, mechanical, electrical, and aeronautical engineering.",
           "minAps": 38,
           "requiresNbt": false,
           "nbtNote": "",
@@ -802,7 +802,7 @@
         },
         {
           "name": "Faculty of Law",
-          "description": "Premier constitutional law, maritime law, and commercial law faculty in South Africa.",
+          "description": "Law faculty covering constitutional, maritime, and commercial law.",
           "minAps": 37,
           "requiresNbt": false,
           "nbtNote": "",
@@ -850,7 +850,7 @@
       "faculties": [
         {
           "name": "Faculty of Engineering, Built Environment & IT (EBIT)",
-          "description": "Flagship engineering, architecture, and computing programmes at Hatfield Campus.",
+          "description": "Engineering, architecture, and computing programmes at Hatfield Campus.",
           "minAps": 35,
           "requiresNbt": false,
           "mathPrereq": "Pure Mathematics 60%–70% & Physical Sciences 60%+",
@@ -1269,7 +1269,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Premier university of African scholarship, renowned for health research, agricultural sciences, and law.",
+      "description": "Public research university with campuses in Durban and Pietermaritzburg, strong in health sciences, agriculture, and law.",
       "popularProgrammes": [
         "Medicine",
         "Chemical Engineering",
@@ -1377,7 +1377,7 @@
       "isRolling": false,
       "description": "Leading vocational training institution in Cape Town with accredited engineering workshop and artisan facilities.",
       "popularProgrammes": [
-        "Mechanical Engineering N1-N3",
+        "Mechanical Engineering N1–N3",
         "Electrical NCV Level 2-4",
         "Boilermaking",
         "Fitting & Turning",
@@ -1391,7 +1391,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Mechanical Engineering N1-N3",
+            "Mechanical Engineering N1–N3",
             "Electrical NCV Level 2-4",
             "Fitting & Turning"
           ]
@@ -1447,8 +1447,8 @@
       "isRolling": false,
       "description": "Pivotal urban TVET college providing affordable vocational training and artisan learnerships in the Gauteng hub.",
       "popularProgrammes": [
-        "Civil & Construction N1-N6",
-        "Electrical Engineering N1-N6",
+        "Civil & Construction N1–N6",
+        "Electrical Engineering N1–N6",
         "Business Studies",
         "Information Technology"
       ],
@@ -1460,8 +1460,8 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Civil & Construction N1-N6",
-            "Electrical Engineering N1-N6"
+            "Civil & Construction N1–N6",
+            "Electrical Engineering N1–N6"
           ]
         },
         {
@@ -1510,7 +1510,7 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Consistently recognized as one of the top-performing TVET colleges nationally with outstanding pass rates.",
+      "description": "Consistently recognised as one of the top-performing TVET colleges nationally with outstanding pass rates.",
       "popularProgrammes": [
         "Boat Building NCV",
         "Electrical Trade Theory",
@@ -1632,7 +1632,7 @@
       "description": "Direct pipeline to mining and heavy engineering industrial sectors in the North West province.",
       "popularProgrammes": [
         "Mining & Extraction Skills",
-        "Diesel Mechanics N1-N3",
+        "Diesel Mechanics N1–N3",
         "Electrical Engineering",
         "Jewellery Design"
       ],
@@ -1644,7 +1644,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Diesel Mechanics N1-N3",
+            "Diesel Mechanics N1–N3",
             "Electrical Engineering"
           ]
         },
@@ -1692,7 +1692,7 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-06-01",
       "isRolling": false,
-      "description": "The Institute for National Development of Learnerships, Employment and Labour Assessment; South Africa's premier national hub for trade tests and Red Seal certification.",
+      "description": "The Institute for National Development of Learnerships, Employment and Labour Assessment - South Africa's national centre for artisan trade tests and Red Seal certification.",
       "popularProgrammes": [
         "Section 26D Trade Testing",
         "Electrician Red Seal",
@@ -1804,7 +1804,7 @@
         "eMalahleni Main Campus"
       ],
       "website": "https://www.ctctraining.co.za",
-      "applicationPortalUrl": "http://www.ctctraining.co.za/bookingProc.asp",
+      "applicationPortalUrl": "https://www.ctctraining.co.za/bookingProc.asp",
       "contactEmail": "info@ctctraining.co.za",
       "phone": "+27 (0)13 692 3121",
       "minAps": 0,
@@ -1812,7 +1812,7 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-06-01",
       "isRolling": false,
-      "description": "Specialized accredited mining and engineering training academy established since 1965.",
+      "description": "Accredited mining and engineering training academy, operating since 1965.",
       "popularProgrammes": [
         "Heavy Equipment Diesel Mechanic",
         "Earth Moving Machinery",
@@ -1951,7 +1951,7 @@
       "closingDate": "2027-01-15",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Accredited private distance education provider specializing in affordable business, management, and technology degrees.",
+      "description": "Accredited private distance education provider specialising in affordable business, management, and technology degrees.",
       "popularProgrammes": [
         "Bachelor of Commerce",
         "BCom Supply Chain",
@@ -2001,7 +2001,7 @@
       "closingDate": "2026-07-31",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Internationally renowned research university leading in engineering, agriculture, medicine, and scientific innovation.",
+      "description": "Public research university known for engineering, agriculture, medicine, and science.",
       "popularProgrammes": [
         "BEng Mechatronic Engineering",
         "MBChB Medicine",
@@ -2157,7 +2157,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-02",
       "isRolling": false,
-      "description": "Historically significant institution championing social transformation, public health, and cutting-edge sciences.",
+      "description": "Public university with strong programmes in public health, education, law, and sciences.",
       "popularProgrammes": [
         "Bachelor of Pharmacy (BPharm)",
         "Dentistry (BChD)",
@@ -2279,7 +2279,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "A comprehensive university pioneering ocean sciences, innovative engineering, and community-centered healthcare in the Eastern Cape.",
+      "description": "Comprehensive Eastern Cape university offering degrees and diplomas, with strengths in ocean sciences, engineering, and community-centred healthcare.",
       "popularProgrammes": [
         "BSc Marine & Ocean Sciences",
         "BEng Mechatronics",
@@ -2952,7 +2952,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Premier institution in Limpopo focused on medical sciences, rural development, water management, and human health.",
+      "description": "Limpopo university focused on health sciences, rural development, and water management.",
       "popularProgrammes": [
         "MBChB Medicine & Surgery",
         "BSc Water & Sanitation",
@@ -3118,7 +3118,7 @@
       "closingDate": "2026-09-30",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Vibrant comprehensive university located near the industrial hub of Richards Bay, specializing in maritime and water sciences.",
+      "description": "Comprehensive university in KwaDlangezwa near Richards Bay, offering degree and diploma courses with strengths in maritime and water sciences.",
       "popularProgrammes": [
         "BSc Hydrology & Water Resources",
         "Maritime Logistics",
@@ -3255,7 +3255,7 @@
         },
         {
           "name": "School of Health Care Sciences",
-          "description": "Specialized rehabilitation, dietetics, physiotherapy, and nursing sciences.",
+          "description": "Specialised rehabilitation, dietetics, physiotherapy, and nursing sciences.",
           "minAps": 34,
           "requiresNbt": false,
           "nbtNote": "",
@@ -3437,11 +3437,11 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Leading rural TVET college in the Western Cape specializing in agriculture, viticulture, hospitality, and engineering.",
+      "description": "Leading rural TVET college in the Western Cape specialising in agriculture, viticulture, hospitality, and engineering.",
       "popularProgrammes": [
         "NCV Primary Agriculture",
-        "Hospitality & Catering N4-N6",
-        "Civil Engineering N1-N6",
+        "Hospitality & Catering N4–N6",
+        "Civil Engineering N1–N6",
         "Tourism"
       ],
       "faculties": [
@@ -3452,7 +3452,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Civil Engineering N1-N6"
+            "Civil Engineering N1–N6"
           ]
         },
         {
@@ -3474,7 +3474,7 @@
           "mathPrereq": "Check campus prospectus",
           "degrees": [
             "NCV Primary Agriculture",
-            "Hospitality & Catering N4-N6",
+            "Hospitality & Catering N4–N6",
             "Tourism"
           ]
         }
@@ -3507,7 +3507,7 @@
       "isRolling": false,
       "description": "Central Cape Town vocational college renowned for artisan trades, mechanical workshops, and creative service industries.",
       "popularProgrammes": [
-        "Electrical & Mechanical Engineering N1-N6",
+        "Electrical & Mechanical Engineering N1–N6",
         "Hospitality Services",
         "Beauty Therapy",
         "Art & Design"
@@ -3520,7 +3520,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Electrical & Mechanical Engineering N1-N6"
+            "Electrical & Mechanical Engineering N1–N6"
           ]
         },
         {
@@ -3574,10 +3574,10 @@
       "isRolling": false,
       "description": "The largest TVET college across the Garden Route and Little Karoo districts, linked directly to regional industries.",
       "popularProgrammes": [
-        "Motor Mechanics N1-N3",
+        "Motor Mechanics N1–N3",
         "Welding & Boilermaking",
         "Tourism Management",
-        "Business Studies N4-N6"
+        "Business Studies N4–N6"
       ],
       "faculties": [
         {
@@ -3587,7 +3587,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Motor Mechanics N1-N3",
+            "Motor Mechanics N1–N3",
             "Welding & Boilermaking"
           ]
         },
@@ -3599,7 +3599,7 @@
           "mathPrereq": "Grade 9+ (NCV) or NSC (N4–N6)",
           "degrees": [
             "Tourism Management",
-            "Business Studies N4-N6"
+            "Business Studies N4–N6"
           ]
         }
       ],
@@ -3697,9 +3697,9 @@
       "isRolling": false,
       "description": "Heavy industrial skills training institution rooted in the manufacturing heart of Ekurhuleni.",
       "popularProgrammes": [
-        "Welding Trade N1-N3",
+        "Welding Trade N1–N3",
         "Automotive Repair",
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Information Technology"
       ],
       "faculties": [
@@ -3710,9 +3710,9 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Welding Trade N1-N3",
+            "Welding Trade N1–N3",
             "Automotive Repair",
-            "Electrical Engineering N1-N6"
+            "Electrical Engineering N1–N6"
           ]
         },
         {
@@ -3832,7 +3832,7 @@
       "description": "One of South Africa's largest TVET colleges with modern simulation centres in Soweto and Roodepoort.",
       "popularProgrammes": [
         "NCV Information Technology",
-        "Civil Engineering N1-N6",
+        "Civil Engineering N1–N6",
         "Primary Agriculture",
         "Financial Management"
       ],
@@ -3844,7 +3844,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Civil Engineering N1-N6"
+            "Civil Engineering N1–N6"
           ]
         },
         {
@@ -3898,7 +3898,7 @@
       "description": "Automotive-linked technical college with dedicated testing facilities next to major automotive assembly plants in Rosslyn. Note: 30 September 2026 deadline applies to NCV Level 2 (2027 intake); verify other NATED/trimester intakes directly on tnc.edu.za.",
       "popularProgrammes": [
         "Automotive Engineering (Rosslyn Hub)",
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Mechatronics",
         "Business Studies"
       ],
@@ -3911,7 +3911,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Automotive Engineering (Rosslyn Hub)",
-            "Electrical Engineering N1-N6",
+            "Electrical Engineering N1–N6",
             "Mechatronics"
           ]
         },
@@ -4023,7 +4023,7 @@
       "isRolling": false,
       "description": "Technical institution serving the West Rand and mining supply chain with trade test preparation.",
       "popularProgrammes": [
-        "Mining Engineering N1-N6",
+        "Mining Engineering N1–N6",
         "Diesel Trade Theory",
         "Fitting & Machining",
         "Office Administration"
@@ -4036,7 +4036,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Mining Engineering N1-N6",
+            "Mining Engineering N1–N6",
             "Fitting & Machining"
           ]
         },
@@ -4156,7 +4156,7 @@
       "popularProgrammes": [
         "Boilermaking & Welding",
         "Motor & Diesel Mechanics",
-        "Instrumentation N1-N6",
+        "Instrumentation N1–N6",
         "Maritime Skills"
       ],
       "faculties": [
@@ -4189,7 +4189,7 @@
           "requiresNbt": false,
           "mathPrereq": "Check campus prospectus",
           "degrees": [
-            "Instrumentation N1-N6",
+            "Instrumentation N1–N6",
             "Maritime Skills"
           ]
         }
@@ -4222,7 +4222,7 @@
       "description": "Urban eThekwini institution providing high-demand technical courses and direct artisan learnerships.",
       "popularProgrammes": [
         "Electrical Engineering",
-        "Civil Engineering N1-N6",
+        "Civil Engineering N1–N6",
         "Hospitality Services",
         "Business Studies"
       ],
@@ -4235,7 +4235,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Electrical Engineering",
-            "Civil Engineering N1-N6"
+            "Civil Engineering N1–N6"
           ]
         },
         {
@@ -4357,7 +4357,7 @@
       "description": "Key coastal technical college linked to Richards Bay Harbour, aluminium smelters, and mining corridors.",
       "popularProgrammes": [
         "Rigging Trade Theory",
-        "Chemical Electrical N1-N6",
+        "Chemical Electrical N1–N6",
         "Fitter & Turner",
         "Maritime Logistics"
       ],
@@ -4369,7 +4369,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Chemical Electrical N1-N6"
+            "Chemical Electrical N1–N6"
           ]
         },
         {
@@ -4420,12 +4420,12 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Heavy industry and steel-making artisan hub in northern KwaZulu-Natal with specialized trade testing units.",
+      "description": "Heavy industry and steel-making artisan hub in northern KwaZulu-Natal with specialised trade testing units.",
       "popularProgrammes": [
         "Heavy Current Electrician",
         "Diesel Trade Theory",
         "Plumbing",
-        "Farming Management N4-N6"
+        "Farming Management N4–N6"
       ],
       "faculties": [
         {
@@ -4446,7 +4446,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or NSC (N4–N6)",
           "degrees": [
-            "Farming Management N4-N6"
+            "Farming Management N4–N6"
           ]
         },
         {
@@ -4544,7 +4544,7 @@
       "isRolling": false,
       "description": "Capital city vocational institution renowned for technical draughting, engineering trades, and commerce.",
       "popularProgrammes": [
-        "Mechanical Engineering N1-N6",
+        "Mechanical Engineering N1–N6",
         "Electrical Light Current",
         "Civil Technology",
         "Marketing"
@@ -4557,7 +4557,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Mechanical Engineering N1-N6",
+            "Mechanical Engineering N1–N6",
             "Electrical Light Current",
             "Civil Technology"
           ]
@@ -4599,7 +4599,7 @@
       "description": "Integrated with South Africa's automotive capital, offering state-of-the-art spray painting and mechanical workshops.",
       "popularProgrammes": [
         "Automotive Body Repair",
-        "Motor Mechanics N1-N3",
+        "Motor Mechanics N1–N3",
         "Electrical Engineering",
         "Tourism"
       ],
@@ -4612,7 +4612,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Automotive Body Repair",
-            "Motor Mechanics N1-N3",
+            "Motor Mechanics N1–N3",
             "Electrical Engineering"
           ]
         },
@@ -4783,7 +4783,7 @@
       "isRolling": false,
       "description": "Vital technical training institution for rural communities across the OR Tambo district.",
       "popularProgrammes": [
-        "Civil Engineering N1-N6",
+        "Civil Engineering N1–N6",
         "Electrical Trade",
         "Bricklaying",
         "Public Management"
@@ -4796,7 +4796,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Civil Engineering N1-N6",
+            "Civil Engineering N1–N6",
             "Electrical Trade"
           ]
         },
@@ -4848,7 +4848,7 @@
       "description": "Serving the Chris Hani district with technical workshops, agriculture, and hospitality programmes.",
       "popularProgrammes": [
         "Motor Mechanics",
-        "Welding N1-N3",
+        "Welding N1–N3",
         "Information Technology",
         "Hospitality"
       ],
@@ -4861,7 +4861,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Motor Mechanics",
-            "Welding N1-N3"
+            "Welding N1–N3"
           ]
         },
         {
@@ -4911,10 +4911,10 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Premier vocational college in central South Africa equipped with advanced artisan trade test facilities.",
+      "description": "Public TVET college in central South Africa with accredited artisan trade test centres.",
       "popularProgrammes": [
         "Plumbing & Solar Water Heating",
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Civil Construction",
         "Graphic Design"
       ],
@@ -4927,7 +4927,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Plumbing & Solar Water Heating",
-            "Electrical Engineering N1-N6",
+            "Electrical Engineering N1–N6",
             "Civil Construction"
           ]
         },
@@ -4982,7 +4982,7 @@
       "isRolling": false,
       "description": "Petrochemical and process manufacturing technical college serving Sasolburg and Kroonstad industries.",
       "popularProgrammes": [
-        "Chemical Operations N1-N6",
+        "Chemical Operations N1–N6",
         "Process Instrumentation",
         "Fitting & Machining",
         "Renewable Energy"
@@ -5016,7 +5016,7 @@
           "requiresNbt": false,
           "mathPrereq": "Check campus prospectus",
           "degrees": [
-            "Chemical Operations N1-N6",
+            "Chemical Operations N1–N6",
             "Process Instrumentation",
             "Renewable Energy"
           ]
@@ -5104,7 +5104,7 @@
       "isRolling": false,
       "description": "Major vocational institution in Polokwane providing engineering, business, and artisan qualifications.",
       "popularProgrammes": [
-        "Civil Engineering N1-N6",
+        "Civil Engineering N1–N6",
         "Electrical Engineering",
         "Hospitality Services",
         "Business Management"
@@ -5117,7 +5117,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Civil Engineering N1-N6",
+            "Civil Engineering N1–N6",
             "Electrical Engineering"
           ]
         },
@@ -5169,7 +5169,7 @@
       "isRolling": false,
       "description": "Leading rural TVET college in northern Limpopo celebrated for high technical exam pass rates.",
       "popularProgrammes": [
-        "Electrical Trade N1-N3",
+        "Electrical Trade N1–N3",
         "Civil Technology",
         "Primary Agriculture",
         "Chemical Engineering"
@@ -5182,7 +5182,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Electrical Trade N1-N3",
+            "Electrical Trade N1–N3",
             "Civil Technology",
             "Chemical Engineering"
           ]
@@ -5303,7 +5303,7 @@
       "description": "Mpumalanga technical training provider focused on forestry, agro-processing, tourism, and engineering.",
       "popularProgrammes": [
         "Forestry & Agriculture",
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Hospitality & Eco-Tourism",
         "Civil Trades"
       ],
@@ -5315,7 +5315,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Electrical Engineering N1-N6",
+            "Electrical Engineering N1–N6",
             "Civil Trades"
           ]
         },
@@ -5367,7 +5367,7 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Positioned in South Africa's power generation heartland, training specialized artisans for Eskom and mining plants.",
+      "description": "Positioned in South Africa's power generation heartland, training specialised artisans for Eskom and mining plants.",
       "popularProgrammes": [
         "Power Station Engineering",
         "Fitting & Turning",
@@ -5436,7 +5436,7 @@
       "description": "Technical institution supporting engineering, mining extraction, and business development in North West.",
       "popularProgrammes": [
         "Gold Mining Trades",
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Civil Construction",
         "Management"
       ],
@@ -5448,7 +5448,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Electrical Engineering N1-N6",
+            "Electrical Engineering N1–N6",
             "Civil Construction"
           ]
         },
@@ -5564,7 +5564,7 @@
       "description": "Serving vast mining and solar project regions from Upington to Kathu (Sishen) and Kuruman.",
       "popularProgrammes": [
         "Iron Ore & Solar Maintenance",
-        "Diesel Mechanics N1-N3",
+        "Diesel Mechanics N1–N3",
         "Welding",
         "Agri-Business"
       ],
@@ -5576,7 +5576,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Diesel Mechanics N1-N3",
+            "Diesel Mechanics N1–N3",
             "Welding"
           ]
         },
@@ -5633,7 +5633,7 @@
       "description": "Eastern Cape public vocational college serving Mnquma and Amathole district with technical and agricultural trades.",
       "popularProgrammes": [
         "Civil Engineering & Building Construction",
-        "Electrical Infrastructure N1-N6",
+        "Electrical Infrastructure N1–N6",
         "Primary Agriculture",
         "Tourism"
       ],
@@ -5646,7 +5646,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Civil Engineering & Building Construction",
-            "Electrical Infrastructure N1-N6"
+            "Electrical Infrastructure N1–N6"
           ]
         },
         {
@@ -5697,7 +5697,7 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Vibrant vocational training centre in the Alfred Nzo District empowering youth with practical artisan skills.",
+      "description": "Public TVET college in the Alfred Nzo District offering NC(V), NATED, and practical artisan training.",
       "popularProgrammes": [
         "Motor Trade Theory",
         "Electrical Engineering",
@@ -5759,11 +5759,11 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Premier technical and artisan training hub situated in the Free State goldfields mining basin.",
+      "description": "Public TVET college in the Free State goldfields offering technical and artisan training.",
       "popularProgrammes": [
         "Mining Operations & Extraction",
         "Fitting & Machining",
-        "Diesel Mechanics N1-N6",
+        "Diesel Mechanics N1–N6",
         "Electrical Trade"
       ],
       "faculties": [
@@ -5775,7 +5775,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Fitting & Machining",
-            "Diesel Mechanics N1-N6",
+            "Diesel Mechanics N1–N6",
             "Electrical Trade"
           ]
         },
@@ -5824,10 +5824,10 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Specialized tropical agriculture, citrus processing, and mechanical engineering college in the Mopani district.",
+      "description": "Specialised tropical agriculture, citrus processing, and mechanical engineering college in the Mopani district.",
       "popularProgrammes": [
         "Agro-Processing & Farming NCV",
-        "Civil Engineering N1-N6",
+        "Civil Engineering N1–N6",
         "Electrical Trade",
         "Business Management"
       ],
@@ -5839,7 +5839,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Civil Engineering N1-N6",
+            "Civil Engineering N1–N6",
             "Electrical Trade"
           ]
         },
@@ -5891,7 +5891,7 @@
       "popularProgrammes": [
         "Heavy Equipment Diesel Mechanic",
         "Boilermaking & Rigging",
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Hospitality & Professional Cookery"
       ],
       "faculties": [
@@ -5903,7 +5903,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Heavy Equipment Diesel Mechanic",
-            "Electrical Engineering N1-N6"
+            "Electrical Engineering N1–N6"
           ]
         },
         {
@@ -6080,7 +6080,7 @@
       "isRolling": false,
       "description": "Central KwaZulu-Natal technical institution with prominent workshops in manufacturing and civil trades.",
       "popularProgrammes": [
-        "Mechanical Engineering N1-N6",
+        "Mechanical Engineering N1–N6",
         "Electrical Light Current",
         "Plumbing Trade",
         "Hospitality Management"
@@ -6093,7 +6093,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Mechanical Engineering N1-N6",
+            "Mechanical Engineering N1–N6",
             "Electrical Light Current",
             "Plumbing Trade"
           ]
@@ -6139,7 +6139,7 @@
       "popularProgrammes": [
         "Carpentry & Cabinetmaking",
         "Motor Mechanics",
-        "Electrical Engineering N1-N3",
+        "Electrical Engineering N1–N3",
         "Primary Agriculture"
       ],
       "faculties": [
@@ -6151,7 +6151,7 @@
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
             "Motor Mechanics",
-            "Electrical Engineering N1-N3"
+            "Electrical Engineering N1–N3"
           ]
         },
         {
@@ -6200,9 +6200,9 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-09-01",
       "isRolling": false,
-      "description": "Premier vocational and technical education college in the Sekhukhune District of Limpopo, championing mining and agricultural trades.",
+      "description": "Public TVET college in Limpopo's Sekhukhune District offering mining and agricultural trade courses.",
       "popularProgrammes": [
-        "Electrical Engineering N1-N6",
+        "Electrical Engineering N1–N6",
         "Civil Engineering & Building",
         "Mechanical Engineering (Fitting & Turning)",
         "Financial Management"
@@ -6215,7 +6215,7 @@
           "requiresNbt": false,
           "mathPrereq": "Grade 9+ (NCV) or Matric Maths & Science (N1–N4)",
           "degrees": [
-            "Electrical Engineering N1-N6",
+            "Electrical Engineering N1–N6",
             "Civil Engineering & Building",
             "Mechanical Engineering (Fitting & Turning)"
           ]
@@ -6260,7 +6260,7 @@
       "description": "Strategic vocational college directly connected to the Medupi Power Station and the Waterberg energy hub.",
       "popularProgrammes": [
         "Power Plant Operations (Medupi/Matimba)",
-        "Boilermaking N1-N6",
+        "Boilermaking N1–N6",
         "Heavy Current Electrician",
         "Diesel Mechanics"
       ],
@@ -6295,7 +6295,7 @@
           "mathPrereq": "Check campus prospectus",
           "degrees": [
             "Power Plant Operations (Medupi/Matimba)",
-            "Boilermaking N1-N6"
+            "Boilermaking N1–N6"
           ]
         }
       ],
@@ -6519,7 +6519,7 @@
       "closingDate": "2027-01-15",
       "openingDate": "2026-04-01",
       "isRolling": false,
-      "description": "Specialized business and management school committed to affordable 21st-century distance and blended education.",
+      "description": "Specialised business and management school committed to affordable 21st-century distance and blended education.",
       "popularProgrammes": [
         "Bachelor of Commerce (BCom)",
         "Higher Certificate in Business Management",
@@ -6862,8 +6862,8 @@
       "campuses": [
         "Kempton Park Aviation Campus"
       ],
-      "website": "http://www.deneltechnicalacademy.co.za/",
-      "applicationPortalUrl": "http://www.deneltechnicalacademy.co.za/courses--training/study-at-dta",
+      "website": "https://www.deneltechnicalacademy.co.za/",
+      "applicationPortalUrl": "https://www.deneltechnicalacademy.co.za/courses--training/study-at-dta",
       "contactEmail": "dta@denel.co.za",
       "phone": "+27 (0)11 927 2000",
       "minAps": 0,
@@ -7152,7 +7152,7 @@
       "closingDate": "2026-11-30",
       "openingDate": "2026-06-01",
       "isRolling": false,
-      "description": "Specialized high-precision technical trade academy operated by the South African Nuclear Energy Corporation.",
+      "description": "Specialised high-precision technical trade academy operated by the South African Nuclear Energy Corporation.",
       "popularProgrammes": [
         "High-Precision Tool & Die Making",
         "Nuclear Grade Welding",
@@ -7688,7 +7688,7 @@
       "openingDate": null,
       "isRolling": false,
       "nsfasAccredited": false,
-      "description": "Public agricultural training institute in northern KwaZulu-Natal (Empangeni) operated by KZNDARD, specializing in subtropical crop and livestock production.",
+      "description": "Public agricultural training institute in northern KwaZulu-Natal (Empangeni) operated by KZNDARD, specialising in subtropical crop and livestock production.",
       "popularProgrammes": [
         "Diploma in Agriculture",
         "Animal Production",
@@ -7780,7 +7780,7 @@
       "faculties": [
         {
           "name": "Livestock, Small Stock & Karoo Agriculture",
-          "description": "Nationally recognized diploma and short courses in small-stock production, wool classing, and farm management.",
+          "description": "Nationally recognised diploma and short courses in small-stock production, wool classing, and farm management.",
           "minAps": 22,
           "requiresNbt": false,
           "mathPrereq": "NSC with English & Maths/Maths Lit",
@@ -7812,7 +7812,7 @@
       "openingDate": null,
       "isRolling": false,
       "nsfasAccredited": false,
-      "description": "Eastern Cape public agricultural institute in Tsolo specializing in Animal Health, livestock management, and rural agricultural development.",
+      "description": "Eastern Cape public agricultural institute in Tsolo specialising in Animal Health, livestock management, and rural agricultural development.",
       "popularProgrammes": [
         "Diploma in Animal Health",
         "Livestock Production",
@@ -7932,7 +7932,7 @@
       "openingDate": null,
       "isRolling": false,
       "nsfasAccredited": false,
-      "description": "Limpopo Department of Agriculture and Rural Development public agricultural college in Marble Hall specializing in irrigation farming, crop production, and livestock.",
+      "description": "Limpopo Department of Agriculture and Rural Development public agricultural college in Marble Hall specialising in irrigation farming, crop production, and livestock.",
       "popularProgrammes": [
         "Diploma in Agriculture",
         "Irrigation & Crop Production",
@@ -7985,6 +7985,9 @@
         "All Accredited Undergraduate Degrees",
         "National Diplomas",
         "TVET NCV & NATED Programmes"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -8018,6 +8021,9 @@
         "Health Sciences",
         "Commerce & Finance",
         "Education & Priority Scarce Skills"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -8046,8 +8052,12 @@
       "isGuidanceOnly": false,
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
-      "applicantCohortNote": "New applicants close 31 Jan 2027; returning bursars closed 30 Nov 2026.",
-      "fields": []
+      "applicantCohortNote": "Covers both 4-year BEd and 1-year PGCE (unlike NRF/CSIR research bursaries).",
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD",
+        "HONOURS"
+      ]
     },
     {
       "id": "funding_nsf_scarce_skills",
@@ -8076,7 +8086,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_isfap",
@@ -8105,7 +8118,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_fasset_seta",
@@ -8134,7 +8150,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_merseta_trade",
@@ -8163,7 +8182,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_chieta_bursary",
@@ -8192,7 +8214,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_sasseta_bursary",
@@ -8220,7 +8245,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_bankseta_bursary",
@@ -8248,7 +8276,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_ceta_bursary",
@@ -8276,7 +8307,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_teta_bursary",
@@ -8304,7 +8338,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_mict_seta",
@@ -8332,7 +8369,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_agriseta_bursary",
@@ -8360,7 +8400,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_cathsseta_bursary",
@@ -8388,7 +8431,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_fpmseta_bursary",
@@ -8416,7 +8462,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_foodbev_seta_bursary",
@@ -8444,7 +8493,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_inseta_bursary",
@@ -8472,7 +8524,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_lgseta_bursary",
@@ -8500,7 +8555,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_pseta_bursary",
@@ -8528,7 +8586,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_services_seta_bursary",
@@ -8556,7 +8617,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_wrseta_bursary",
@@ -8585,7 +8649,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_ewseta_bursary",
@@ -8613,7 +8680,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_sasol_corporate",
@@ -8643,7 +8713,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "Distinct from Sasol Foundation bursaries (1–23 Aug 2026). Confirm current call on sasolbursaries.com.",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_eskom_academic",
@@ -8672,7 +8745,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_anglo_american",
@@ -8701,7 +8777,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_vodacom_merit",
@@ -8730,7 +8809,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_allan_gray_fellowship",
@@ -8760,7 +8842,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_standard_bank",
@@ -8789,7 +8874,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_shoprite_bursary",
@@ -8817,7 +8905,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_old_mutual_actuarial",
@@ -8846,7 +8937,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_motsepe_foundation",
@@ -8873,7 +8967,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_multichoice_tech",
@@ -8901,7 +8998,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_gcra_bursary",
@@ -8929,7 +9029,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_masakhisizwe",
@@ -8957,7 +9060,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_kzn_premier",
@@ -8985,7 +9091,10 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_section_26d_stipend",
@@ -9013,12 +9122,15 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
     },
     {
       "id": "funding_nrf_postgrad",
-      "name": "NRF Postgraduate Scholarships (Honours, Masters & PhD)",
-      "provider": "National Research Foundation (DSI / DHET)",
+      "name": "DSTI-NRF Postgraduate Scholarships (Honours, Master's & PhD)",
+      "provider": "National Research Foundation (DSTI / NRF Connect)",
       "type": "POSTGRADUATE",
       "amount": "Full Cost of Study: Household income ≤ R350k; Partial Cost of Study: Merit-based (all incomes)",
       "coverage": "100% University Tuition & Registration Fees; Full Living Allowance / Stipend (R150,000 - R180,000/year for Masters/PhD); Electronic Study Device Allowance; Research Project & Laboratory Consumables Grant; International Conference & Mobility Support",
@@ -9032,25 +9144,32 @@
       "eligibility": "Postgraduate Students (Honours, Master's, and Doctoral candidates across all disciplines)",
       "maxIncomeThreshold": "Full Cost of Study: Household income ≤ R350k; Partial Cost of Study: Merit-based (all incomes)",
       "howToApply": "",
-      "websiteUrl": "https://www.nrf.ac.za/nrf-for-post-graduate-students/bursaries-scholarships/",
+      "websiteUrl": "https://nrfconnect.nrf.ac.za/",
       "contactEmail": "",
       "contactPhone": "",
-      "closingDate": "2026-07-31",
-      "openingDate": "2026-04-01",
+      "closingDate": "2026-07-03",
+      "openingDate": "2026-04-16",
       "isRolling": false,
       "isGuidanceOnly": false,
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
-      "applicantCohortNote": "",
-      "fields": []
+      "applicantCohortNote": "Requires ORCID ID; internal university DA deadlines close earlier than NRF national dates; 12 hrs/wk work cap.",
+      "fields": [],
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD"
+      ],
+      "citizenship": "SA / PR (5% int'l quota M/D)",
+      "submissionType": "DA Routes (Earlier Internal Cut-off)"
     },
     {
       "id": "funding_csir_postgrad",
       "name": "CSIR Postgraduate Bursary & Research Studentship",
       "provider": "Council for Scientific and Industrial Research (CSIR)",
       "type": "POSTGRADUATE",
-      "amount": "Merit and research alignment based",
-      "coverage": "Full University Tuition Fees; Substantial Monthly Research Stipend; Access to world-class CSIR laboratories and supercomputing clusters; Supervision by leading Chief Researchers; Industry placement upon thesis completion",
+      "amount": "Hons R130k • Master's R140k • PhD R160k + R10k laptop",
+      "coverage": "Full University Tuition Fees; Substantial Monthly Research Stipend; Access to CSIR labs and supercomputing facilities; supervision by CSIR researchers; Industry placement upon thesis completion",
       "coversList": [
         "Full University Tuition Fees",
         "Substantial Monthly Research Stipend",
@@ -9064,14 +9183,21 @@
       "websiteUrl": "https://www.csir.co.za/careers/students-graduates/bursaries",
       "contactEmail": "",
       "contactPhone": "",
-      "closingDate": "2026-08-31",
-      "openingDate": "2026-05-01",
+      "closingDate": "2026-09-15",
+      "openingDate": "2026-06-01",
       "isRolling": false,
       "isGuidanceOnly": false,
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD"
+      ],
+      "citizenship": "SA / PR (Full-time Unemployed)",
+      "submissionType": "Self-Apply"
     },
     {
       "id": "funding_chevening_sa",
@@ -9093,14 +9219,20 @@
       "websiteUrl": "https://www.chevening.org/scholarship/south-africa/",
       "contactEmail": "",
       "contactPhone": "",
-      "closingDate": "2026-11-15",
-      "openingDate": "2026-08-01",
+      "closingDate": "2026-10-06",
+      "openingDate": "2026-08-04",
       "isRolling": false,
       "isGuidanceOnly": false,
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "MASTERS",
+        "INTERNATIONAL"
+      ],
+      "citizenship": "SA Citizen (2 yrs work exp)",
+      "submissionType": "Self-Apply"
     },
     {
       "id": "funding_mandela_rhodes",
@@ -9129,7 +9261,13 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS"
+      ],
+      "citizenship": "African Citizens (Age 19–29)",
+      "submissionType": "Self-Apply"
     },
     {
       "id": "funding_rhodes_scholarship",
@@ -9157,11 +9295,19 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD",
+        "INTERNATIONAL"
+      ],
+      "citizenship": "Southern Africa Citizens",
+      "submissionType": "Self-Apply"
     },
     {
       "id": "funding_daad_in_country",
-      "name": "DAAD In-Country / In-Region Postgraduate Scholarships",
+      "name": "NRF-DAAD In-Country Postgraduate Scholarships (Master's & PhD)",
       "provider": "German Academic Exchange Service (DAAD)",
       "type": "POSTGRADUATE",
       "amount": "Full development fellowship",
@@ -9186,7 +9332,14 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "MASTERS",
+        "PHD",
+        "INTERNATIONAL"
+      ],
+      "citizenship": "SA / PR (Full-time)",
+      "submissionType": "NRF Connect / DA"
     },
     {
       "id": "funding_allan_gray_fellowship_postgrad",
@@ -9215,7 +9368,13 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS"
+      ],
+      "citizenship": "SA / Namibian / Botswanan",
+      "submissionType": "Self-Apply"
     },
     {
       "id": "funding_sasol_postgrad",
@@ -9223,11 +9382,11 @@
       "provider": "Sasol South Africa",
       "type": "POSTGRADUATE",
       "amount": "Merit-based corporate award",
-      "coverage": "100% University Tuition & Registration; Comprehensive Annual Research Stipend (R120,000+); Specialized Laboratory Research Consumables Allowance; Mentorship by Sasol Senior Scientists & Engineers; Career opportunities at Sasol R&D and industrial operations",
+      "coverage": "100% University Tuition & Registration; Comprehensive Annual Research Stipend (R120,000+); Specialised laboratory research consumables allowance; Mentorship by Sasol Senior Scientists & Engineers; Career opportunities at Sasol R&D and industrial operations",
       "coversList": [
         "100% University Tuition & Registration",
         "Comprehensive Annual Research Stipend (R120,000+)",
-        "Specialized Laboratory Research Consumables Allowance",
+        "Specialised laboratory research consumables allowance",
         "Mentorship by Sasol Senior Scientists & Engineers",
         "Career opportunities at Sasol R&D and industrial operations"
       ],
@@ -9244,7 +9403,14 @@
       "hasVerifiedActiveCall": false,
       "isRootProviderLink": false,
       "applicantCohortNote": "",
-      "fields": []
+      "fields": [],
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD"
+      ],
+      "citizenship": "SA Citizen",
+      "submissionType": "Self-Apply"
     },
     {
       "id": "funding_etdp_seta",
@@ -9276,6 +9442,9 @@
         "Early Childhood Development (ECD)",
         "Adult Education & Training",
         "Skills Development"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9309,6 +9478,9 @@
         "Medicine & Allied Health",
         "Social Work",
         "Veterinary Science"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9343,6 +9515,9 @@
         "Geology",
         "Mine Surveying",
         "Electrical & Mechanical Engineering"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9375,6 +9550,9 @@
         "Paid Learnerships",
         "Work-Readiness",
         "Public Employment (PYEI)"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9407,6 +9585,9 @@
         "Retail & Banking",
         "Tech & Digital",
         "Green Economy & Tourism"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9439,6 +9620,9 @@
         "Digital & Tech",
         "Retail & Hospitality",
         "Work-Readiness"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9471,6 +9655,9 @@
         "Job Preparedness",
         "Career Guidance",
         "National Youth Service"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9486,7 +9673,7 @@
         "Textbook allowance",
         "Paid vacation work & graduate pipeline"
       ],
-      "eligibility": "South African citizens studying full-time BEng/BSc Engineering (Electrical, Electronic, Mechanical, Industrial, Metallurgy) or specialized BSc/Diploma (Data Science, CS, Accounting, GIS)",
+      "eligibility": "South African citizens studying full-time BEng/BSc Engineering (Electrical, Electronic, Mechanical, Industrial, Metallurgy) or specialised BSc/Diploma (Data Science, CS, Accounting, GIS)",
       "maxIncomeThreshold": "Merit & transformation-based; verify annual call on transnet.net",
       "howToApply": "Apply online during Transnet's annual bursary intake via transnet.net careers/bursaries portal.",
       "websiteUrl": "https://www.transnet.net/YouthDevelopmentProgrammes",
@@ -9504,6 +9691,9 @@
         "Industrial & Metallurgical Engineering",
         "Computer & Data Science",
         "Accounting Science"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9537,6 +9727,9 @@
         "Computer Science / Information Systems",
         "Supply Chain & Procurement",
         "Town & Regional Planning / Property"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
       ]
     },
     {
@@ -9569,6 +9762,646 @@
         "Water Science & Sanitation",
         "Chemistry & Microbiology",
         "Accounting & LLB"
+      ],
+      "studyLevels": [
+        "UNDERGRAD"
+      ]
+    },
+    {
+      "id": "funding_nrf_postdoc_fiss",
+      "name": "DSTI-NRF Postdoctoral Fellowships (Freestanding, Innovation & Scarce Skills)",
+      "provider": "National Research Foundation (NRF Connect)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "POSTDOC"
+      ],
+      "citizenship": "SA / PR & International at SA Univ.",
+      "submissionType": "DA / Host Univ. Submits",
+      "isPostdoc": true,
+      "amount": "R320,000/yr tax-free stipend + R50,000 research costs",
+      "coverage": "R320,000/year non-taxable living stipend; R50,000/year research running expenses; 2-year tenure at an SA public university or science council.",
+      "coversList": [
+        "R320,000/year tax-free fellowship stipend",
+        "R50,000/year research expenses grant",
+        "2-year full-time postdoctoral placement"
+      ],
+      "eligibility": "PhD obtained within the last 5 years; host researcher and SA university Designated Authority (DA) support required.",
+      "maxIncomeThreshold": "Merit-based (no household income cap)",
+      "howToApply": "Apply online via NRF Connect with an ORCID ID before your host university's internal DA closing date (typically April–May).",
+      "websiteUrl": "https://www.nrf.ac.za/funding/nrf-call-for-proposals-for-funding-in-2026-and-2027/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2026-05-31",
+      "openingDate": "2026-03-01",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": false,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Internal university DA deadlines close earlier than national NRF dates.",
+      "fields": [
+        "All Disciplines",
+        "Postdoc",
+        "Research"
+      ]
+    },
+    {
+      "id": "funding_samrc_pg",
+      "name": "SAMRC Postgraduate Research Associate Programme (Master's & PhD)",
+      "provider": "South African Medical Research Council (SAMRC)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "MASTERS",
+        "PHD"
+      ],
+      "citizenship": "SA Citizen / Permanent Resident",
+      "submissionType": "Self-Apply + Supervisor Sign-off",
+      "amount": "Master's R200,000/yr • PhD R250,000/yr",
+      "coverage": "R200,000/year for full-time Master's (1+1 yr) or R250,000/year for full-time PhD (3+1 yr) in clinical and health sciences research.",
+      "coversList": [
+        "R200,000/yr Master's scholarship",
+        "R250,000/yr PhD scholarship",
+        "Clinical & health research host support"
+      ],
+      "eligibility": "Full-time SA citizens/PRs with an approved research proposal, ethics clearance (where applicable), and host unit support.",
+      "maxIncomeThreshold": "Merit & research-proposal based",
+      "howToApply": "Submit online via SAMRC funding portal with supervisor endorsement.",
+      "websiteUrl": "https://www.samrc.ac.za/funding/samrc-postgraduate-research-associate-programme-phd-scholarships-clinicalhealth-research",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2026-10-06",
+      "openingDate": "2026-07-22",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": false,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Requires approved proposal and supervisor sign-off.",
+      "fields": [
+        "Health Sciences",
+        "Medicine",
+        "Clinical Research"
+      ]
+    },
+    {
+      "id": "funding_nihss_postgrad",
+      "name": "NIHSS Doctoral, Postdoctoral & Africa Mobility Fellowships",
+      "provider": "National Institute for the Humanities & Social Sciences",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "PHD",
+        "POSTDOC"
+      ],
+      "citizenship": "SA Citizen (HSS Public Univ.)",
+      "submissionType": "Self-Apply / Host Institution",
+      "isPostdoc": true,
+      "amount": "Full PhD / Postdoc stipend + Africa mobility grants",
+      "coverage": "Doctoral scholarships (SAHUDA / CODESRIA), postdoctoral fellowships, and short-term mobility grants to non-SA African universities.",
+      "coversList": [
+        "Doctoral scholarship stipend & research support",
+        "Postdoctoral fellowship opportunities",
+        "African university research mobility grants"
+      ],
+      "eligibility": "Humanities and Social Sciences PhD candidates and postdoctoral fellows at SA public universities.",
+      "maxIncomeThreshold": "Merit-based",
+      "howToApply": "Check active annual calls and submit on the official NIHSS funding portal.",
+      "websiteUrl": "https://nihss.ac.za/nihss-funding",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Dedicated Humanities & Social Sciences funding (often under-served by SET funders).",
+      "fields": [
+        "Humanities",
+        "Social Sciences",
+        "Postdoc"
+      ]
+    },
+    {
+      "id": "funding_wrc_erap",
+      "name": "WRC Emerging Researchers Acceleration Programme (ERAP — PhD)",
+      "provider": "Water Research Commission (WRC)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "PHD"
+      ],
+      "citizenship": "SA Public Univ. PhD Candidates",
+      "submissionType": "Supervisor Submits on WRC BMS",
+      "amount": "Water-sector PhD research & bursary support",
+      "coverage": "Structured doctoral research support in water resources, sanitation, climate resilience, and aquatic sciences.",
+      "coversList": [
+        "PhD research & student support",
+        "Water-sector mentorship & project alignment"
+      ],
+      "eligibility": "PhD candidates registered at SA universities in water-related fields.",
+      "maxIncomeThreshold": "Merit & project-aligned",
+      "howToApply": "Your PhD supervisor must submit the application on the WRC Business Management System (BMS); students cannot apply directly.",
+      "websiteUrl": "https://www.wrc.org.za/rdi-opportunities/title-emerging-researchers-acceleration-programme/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2026-11-05",
+      "openingDate": "2026-09-01",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": false,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Supervisor must submit on WRC BMS; direct student submissions are not accepted.",
+      "fields": [
+        "Water Sciences",
+        "Environmental",
+        "Engineering"
+      ]
+    },
+    {
+      "id": "funding_arc_pdp",
+      "name": "ARC Professional Development Programme (Master's, PhD & Postdoc)",
+      "provider": "Agricultural Research Council (ARC)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "MASTERS",
+        "PHD",
+        "POSTDOC"
+      ],
+      "citizenship": "SA Citizens / PRs",
+      "submissionType": "Rolling Vacancy Applications",
+      "isPostdoc": true,
+      "amount": "Full study funding + stipend + mentored project placement",
+      "coverage": "Mentored 2-year Master's, 3-year PhD, and 2-year Postdoctoral placements across ARC research institutes.",
+      "coversList": [
+        "Full tuition & living stipend",
+        "Mentorship by senior ARC researchers",
+        "Hands-on project & lab placement"
+      ],
+      "eligibility": "Graduates in agricultural sciences, biotechnology, botany, veterinary sciences, agricultural economics, and statistics.",
+      "maxIncomeThreshold": "Merit & vacancy-based",
+      "howToApply": "Monitor ARC Careers & PDP portal continuously; projects are advertised as funded vacancies open.",
+      "websiteUrl": "https://www.arc.agric.za/Pages/Careers/PDP-and-Graduate-Placement.aspx",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Rolling vacancies year-round across ARC institutes.",
+      "fields": [
+        "Agriculture",
+        "Biotechnology",
+        "Statistics"
+      ]
+    },
+    {
+      "id": "funding_isfap_pg",
+      "name": "ISFAP Postgraduate Discretionary Funding",
+      "provider": "Ikusasa Student Financial Aid Programme (ISFAP)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS"
+      ],
+      "citizenship": "SA Citizens (Household Means-Tested)",
+      "submissionType": "Self-Apply (ISFAP PG Portal)",
+      "amount": "Means-tested tuition & wrap-around support",
+      "coverage": "Financial aid and academic support for missing-middle and lower-income South African students entering first postgraduate degrees.",
+      "coversList": [
+        "Tuition & registration support",
+        "Household means-tested financial aid"
+      ],
+      "eligibility": "South African citizens meeting household income criteria for eligible postgraduate qualifications at partner institutions.",
+      "maxIncomeThreshold": "Household income means-tested",
+      "howToApply": "Apply online via the dedicated ISFAP Postgraduate application portal.",
+      "websiteUrl": "https://pg.isfap.org.za/content/welcome-isfap-online-applications",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Separate portal from undergraduate ISFAP applications.",
+      "fields": [
+        "All Disciplines",
+        "Missing-Middle"
+      ]
+    },
+    {
+      "id": "funding_up_postdoc",
+      "name": "University of Pretoria (UP) Postdoctoral Research Fellowships",
+      "provider": "University of Pretoria",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "POSTDOC"
+      ],
+      "citizenship": "SA & International (PhD ≤ 5 yrs)",
+      "submissionType": "Host Dept / Supervisor Nominates",
+      "isPostdoc": true,
+      "amount": "R250,000/yr tax-free (2 yrs) or R125k co-funded",
+      "coverage": "R250,000/year tax-exempt fellowship (up to 2 years) or UP Co-funded R125,000/yr matched by at least R125,000 from the host supervisor.",
+      "coversList": [
+        "R250,000/year tax-free stipend",
+        "2-year renewable research fellowship",
+        "Co-funded supervisor option available"
+      ],
+      "eligibility": "PhD awarded within the last 5 years; requires an academic host at UP.",
+      "maxIncomeThreshold": "Merit-based",
+      "howToApply": "Contact a UP faculty host researcher first; calls and NRF/SARAO postdoc windows are listed on the UP Postdoc portal.",
+      "websiteUrl": "https://www.up.ac.za/postdoctoral-research/postdoctoral-funding-opportunities",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Secure a UP academic host before internal nomination cut-offs.",
+      "fields": [
+        "Postdoc",
+        "All Disciplines"
+      ]
+    },
+    {
+      "id": "funding_uj_ges40_postdoc",
+      "name": "UJ GES 4.0 Postdoctoral Research Fellowships",
+      "provider": "University of Johannesburg (UJ)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "POSTDOC"
+      ],
+      "citizenship": "SA & International (PhD ≤ 5 yrs)",
+      "submissionType": "Faculty / Host Researcher",
+      "isPostdoc": true,
+      "amount": "R250,000/yr tax-free (12 months, renewable)",
+      "coverage": "Approximately 180 annual fellowships across UJ faculties aligned with 4IR and societal impact research; R250,000/year tax-free stipend.",
+      "coversList": [
+        "R250,000/year tax-free fellowship",
+        "12-month tenure (renewable on output)",
+        "Multidisciplinary 4IR & impact focus"
+      ],
+      "eligibility": "PhD obtained within 5 years; publication track record and host supervisor alignment.",
+      "maxIncomeThreshold": "Merit-based",
+      "howToApply": "Approach a UJ faculty host or check UJ Postgraduate School postdoctoral notices.",
+      "websiteUrl": "https://www.uj.ac.za/postgraduate-school/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Contact a UJ department host directly for annual GES 4.0 nomination windows.",
+      "fields": [
+        "Postdoc",
+        "4IR",
+        "All Disciplines"
+      ]
+    },
+    {
+      "id": "funding_ukzn_postdoc",
+      "name": "UKZN College & Faculty Postdoctoral Fellowships",
+      "provider": "University of KwaZulu-Natal (UKZN)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "POSTDOC"
+      ],
+      "citizenship": "SA & International (Postdoc/Work Visa)",
+      "submissionType": "Per-College Advertised Calls",
+      "isPostdoc": true,
+      "amount": "R250,000 – R280,000/yr (incl. running expenses)",
+      "coverage": "Faculty-advertised fellowships such as Mazisi Kunene Postdoc (R250k/yr) and College of Health Sciences Postdoc (R280k/yr incl. R30k running costs).",
+      "coversList": [
+        "R250,000–R280,000/yr fellowship stipend",
+        "Research running costs (college-dependent)"
+      ],
+      "eligibility": "PhD within 5 years; international fellows note UKZN HR requires a postdoc/work-appropriate visa rather than a standard study visa.",
+      "maxIncomeThreshold": "Merit-based",
+      "howToApply": "Watch UKZN official notices and college websites for open postdoctoral calls.",
+      "websiteUrl": "https://research.ukzn.ac.za/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Rolling college-level calls; check UKZN visa guidance for international fellows.",
+      "fields": [
+        "Postdoc",
+        "Health Sciences",
+        "Humanities",
+        "STEM"
+      ]
+    },
+    {
+      "id": "funding_nmu_postdoc",
+      "name": "NMU Postgraduate, Language Editing & Council Postdoc Fellowships",
+      "provider": "Nelson Mandela University (Office of Research Development)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD",
+        "POSTDOC"
+      ],
+      "citizenship": "SA & International (Programme-specific)",
+      "submissionType": "FindFunding@RD / Host Nomination",
+      "isPostdoc": true,
+      "amount": "PGRS + Conference Travel + Language Editing + Council PDRF",
+      "coverage": "Includes Honours/Master's/PhD PGRS scholarships, part-time M/D support, Conference Travel Grants, Language Editing/Finalisation funding, and Council/VC Postdoc Fellowships.",
+      "coversList": [
+        "PGRS Hons / Master's / PhD scholarships",
+        "Conference travel & language editing micro-grants",
+        "Council & VC Postdoctoral Fellowships"
+      ],
+      "eligibility": "Registered or prospective NMU postgraduate students and PhD graduates (≤5 yrs for Postdoc).",
+      "maxIncomeThreshold": "Merit & need options",
+      "howToApply": "Browse active calls on NMU's Research Development Postgraduate Funding hub.",
+      "websiteUrl": "https://rd.mandela.ac.za/Postgraduate-Student-Funding",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "One of the few SA hubs explicitly funding part-time M/D and pre-submission language editing.",
+      "fields": [
+        "Postdoc",
+        "Micro-Grants",
+        "All Disciplines"
+      ]
+    },
+    {
+      "id": "funding_wits_pg_portal",
+      "name": "Wits Postgraduate Funding Portal (147+ Opportunities)",
+      "provider": "University of the Witwatersrand (Wits)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD",
+        "POSTDOC"
+      ],
+      "citizenship": "Varies by Listed Award",
+      "submissionType": "Searchable Central Portal",
+      "isPostdoc": true,
+      "amount": "Internal Merit, Faculty Bursaries & External Fellowships",
+      "coverage": "Live searchable database of internal Wits merit awards, faculty bursaries, postdoctoral fellowships, and external scholarships filterable by closing date.",
+      "coversList": [
+        "147+ filterable postgraduate funding calls",
+        "Internal merit & need-based awards",
+        "Postdoctoral tax & fellowship guidance"
+      ],
+      "eligibility": "Prospective and current Wits Honours, Master's, PhD, and Postdoctoral scholars.",
+      "maxIncomeThreshold": "Varies by award",
+      "howToApply": "Filter by study level and closing date on the official Wits Funding Portal.",
+      "websiteUrl": "https://www.wits.ac.za/funding-portal/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Separate application from academic admission.",
+      "fields": [
+        "All Disciplines",
+        "Postdoc"
+      ]
+    },
+    {
+      "id": "funding_uct_pg_hub",
+      "name": "UCT Postgraduate Funding Hub & GAP / Conference Grants",
+      "provider": "University of Cape Town (UCT)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS",
+        "PHD",
+        "POSTDOC"
+      ],
+      "citizenship": "SA / PR (Need & GAP) + International Merit",
+      "submissionType": "Separate Admission & Funding Apps",
+      "isPostdoc": true,
+      "amount": "2027 Caps: Hons R190k • M R254k • PhD R315k",
+      "coverage": "Need awards (≤R350k), GAP funding (R350k–R600k household income), merit scholarships, biannual conference travel grants, and postdoctoral fellowships.",
+      "coversList": [
+        "Need-based (≤R350k) & GAP (R350k–R600k) awards",
+        "Biannual conference travel grants",
+        "Postdoctoral fellowships & Handbook 14 rules"
+      ],
+      "eligibility": "UCT postgraduate applicants; stacking multiple awards above UCT's concurrency cap triggers clawbacks.",
+      "maxIncomeThreshold": "≤R350k (Need) / R350k–R600k (GAP)",
+      "howToApply": "Apply for UCT funding separately from academic admission via the UCT Postgraduate Hub.",
+      "websiteUrl": "https://uct.ac.za/postgraduate-hub/fees-funding-funding-support/applying-funding",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "",
+      "openingDate": "",
+      "isRolling": true,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Admission does not trigger funding automatically; check Handbook 14 concurrency caps.",
+      "fields": [
+        "All Disciplines",
+        "Micro-Grants",
+        "Postdoc"
+      ]
+    },
+    {
+      "id": "funding_omt_postgrad",
+      "name": "Oppenheimer Memorial Trust (OMT) Postgraduate & Postdoc Scholarships",
+      "provider": "Oppenheimer Memorial Trust (OMT)",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "MASTERS",
+        "PHD",
+        "POSTDOC",
+        "INTERNATIONAL"
+      ],
+      "citizenship": "SA Citizens (SA Preferred)",
+      "submissionType": "Self-Apply (Bi-annual Cycles)",
+      "isPostdoc": true,
+      "amount": "Competitive M, PhD & Postdoc grants (excl. MBA/DBA)",
+      "coverage": "Supports Master's, Doctoral, and Postdoctoral study in South Africa (or abroad only for specialised fields unavailable locally). Also runs the R3m Harry Oppenheimer Fellowship (closes 31 Jan 2027).",
+      "coversList": [
+        "Master's, PhD & Postdoctoral study grants",
+        "Bi-annual intake windows (Jan–Mar & Jun–Aug)",
+        "Harry Oppenheimer Fellowship (closes 31 Jan 2027)"
+      ],
+      "eligibility": "South African nationals with strong academic records; excludes MBAs, DBAs, and narrowly commercial degrees.",
+      "maxIncomeThreshold": "Merit-based",
+      "howToApply": "Apply online during the Jan–Mar (for Jul–Dec start) or Jun–Aug (for Jan–Jun start) window.",
+      "websiteUrl": "https://www.omt.org.za/postgraduate-study",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2027-01-31",
+      "openingDate": "2026-11-01",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Harry Oppenheimer Fellowship closes 31 Jan 2027; next PG cycle opens Jan 2027.",
+      "fields": [
+        "Research",
+        "Postdoc",
+        "All Disciplines"
+      ]
+    },
+    {
+      "id": "funding_canon_collins",
+      "name": "Canon Collins Trust Postgraduate Scholarships (SA)",
+      "provider": "Canon Collins Educational & Legal Assistance Trust",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "MASTERS",
+        "PHD"
+      ],
+      "citizenship": "SA & SADC Nationals / Refugees",
+      "submissionType": "Self-Apply (Annual Call)",
+      "amount": "R20,000 – R100,000/yr (up to 2–3 yrs)",
+      "coverage": "Annual scholarships for Master's and PhD study in South Africa in Justice/Law/Economics, Climate, Education, and Humanities.",
+      "coversList": [
+        "R20,000 – R100,000/year grant",
+        "Up to 2 years (reapply for 3rd year)",
+        "Open to SA, SADC nationals & refugees"
+      ],
+      "eligibility": "SA or SADC nationals/refugees pursuing social justice, education, humanities, or climate-related Master's/PhD degrees in SA.",
+      "maxIncomeThreshold": "Merit & social-impact based",
+      "howToApply": "Apply online during the annual call. Strict anti-AI policy: using generative AI in essays leads to disqualification.",
+      "websiteUrl": "https://canoncollins.org/scholarships/canon-collins-south-africa/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2026-08-31",
+      "openingDate": "2026-06-01",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": false,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Strict anti-AI policy: generative AI in applications leads to disqualification.",
+      "fields": [
+        "Law",
+        "Education",
+        "Humanities",
+        "Climate"
+      ]
+    },
+    {
+      "id": "funding_commonwealth_acu",
+      "name": "Commonwealth Scholarships (CSC UK & ACU QECS)",
+      "provider": "Commonwealth Scholarship Commission / ACU",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "MASTERS",
+        "PHD",
+        "INTERNATIONAL"
+      ],
+      "citizenship": "SA Citizens (Return Commitment)",
+      "submissionType": "Self-Apply + Host Admission",
+      "amount": "Full tuition + living stipend + airfare",
+      "coverage": "UK Master's/PhD awards (CSC) and Queen Elizabeth Commonwealth Scholarships (ACU QECS) in low/middle-income Commonwealth countries.",
+      "coversList": [
+        "Full tuition fees",
+        "Living allowance & return flights",
+        "ACU QECS Cycle 1 closes 13 Jan 2027"
+      ],
+      "eligibility": "South African citizens meeting degree requirements with a home-country return commitment.",
+      "maxIncomeThreshold": "Merit & development-impact based",
+      "howToApply": "Check CSC UK (annual Oct–Dec) or ACU QECS (Cycle 1 closes 13 Jan 2027; Cycle 2 in Mar/Apr 2027).",
+      "websiteUrl": "https://cscuk.fcdo.gov.uk/scholarships/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2027-01-13",
+      "openingDate": "2026-11-15",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": true,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "ACU QECS Cycle 1 closes 13 Jan 2027; Cycle 2 opens Mar/Apr 2027.",
+      "fields": [
+        "International",
+        "All Disciplines"
+      ]
+    },
+    {
+      "id": "funding_fulbright_sa",
+      "name": "Fulbright Foreign Student Program (South Africa to USA)",
+      "provider": "US Embassy & Fulbright Commission South Africa",
+      "type": "POSTGRADUATE",
+      "studyLevels": [
+        "MASTERS",
+        "PHD",
+        "INTERNATIONAL"
+      ],
+      "citizenship": "SA Citizens (Return Commitment)",
+      "submissionType": "Self-Apply (Annual April Cut-off)",
+      "amount": "Full US tuition + stipend + J-1 visa + flights",
+      "coverage": "Fully funded Master's, PhD, or Visiting Student Researcher placements at accredited US universities.",
+      "coversList": [
+        "Full US tuition & university fees",
+        "Monthly living stipend & health insurance",
+        "J-1 visa sponsorship & return flights"
+      ],
+      "eligibility": "SA citizens with a 4-year/Honours degree (for Master's) or Master's degree (for PhD); GRE/TOEFL required at semi-final stage.",
+      "maxIncomeThreshold": "Merit-based",
+      "howToApply": "Apply online via the official US Embassy / Fulbright South Africa call (closes each April for the following year's US intake).",
+      "websiteUrl": "https://za.usembassy.gov/education-culture/fulbright-programs/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2027-04-08",
+      "openingDate": "2027-01-15",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": false,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Next cycle opens mid-January 2027 (closing early April 2027).",
+      "fields": [
+        "International",
+        "All Disciplines"
+      ]
+    },
+    {
+      "id": "funding_hsrc_internship",
+      "name": "DSTI-HSRC Paid Research Internship (Completed NQF 7–9)",
+      "provider": "Human Sciences Research Council (HSRC)",
+      "type": "YOUTH_PATHWAYS",
+      "studyLevels": [
+        "HONOURS",
+        "MASTERS"
+      ],
+      "citizenship": "Unemployed SA / PR (≤ 35 yrs)",
+      "submissionType": "Periodic National Calls",
+      "amount": "24-month paid research placement",
+      "coverage": "Two-year paid research internship placing unemployed NQF 7–9 graduates at SA universities, science councils, and research institutes.",
+      "coversList": [
+        "24-month monthly research stipend",
+        "Mentored placement at SA research host"
+      ],
+      "eligibility": "Unemployed SA citizens/PRs aged ≤35 with completed NQF 7–9 degrees. NOT open to full-time registered students or PhD holders (NQF 10).",
+      "maxIncomeThreshold": "Unemployed graduates",
+      "howToApply": "Watch the HSRC website for the next biennial intake call.",
+      "websiteUrl": "https://hsrc.ac.za/hsrc-internship-programme-2025-27/",
+      "contactEmail": "",
+      "contactPhone": "",
+      "closingDate": "2026-03-31",
+      "openingDate": "2026-01-15",
+      "isRolling": false,
+      "isGuidanceOnly": false,
+      "hasVerifiedActiveCall": false,
+      "isRootProviderLink": false,
+      "applicantCohortNote": "Only for completed NQF 7–9 graduates (not registered students or PhDs).",
+      "fields": [
+        "Research",
+        "Graduate Internship"
       ]
     }
   ],
@@ -9840,5 +10673,5 @@
     }
   ],
   "logoDataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRWR1SHViIj48dGl0bGU+RWR1SHViPC90aXRsZT48cmVjdCBpZD0idGlsZSIgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCIgcng9IjI2Ni4yNCIgZmlsbD0iIzBGNzY2RSIvPjxwYXRoIGlkPSJzdW4iIGZpbGw9IiNFOEEzM0QiIGQ9Ik0yMDIuMzQyIDcwMy42OTNDMTA4LjM2NiA1NTEuMTgyIDEzOS40MjkgMzUyLjk1MyAyNzUuNTUzIDIzNi41QzQxMS42NzYgMTIwLjA0NiA2MTIuMzI0IDEyMC4wNDYgNzQ4LjQ0NyAyMzYuNUM4ODQuNTcxIDM1Mi45NTMgOTE1LjYzNCA1NTEuMTgyIDgyMS42NTggNzAzLjY5M0M3NTMuMzYyIDcwMy42OTMgNjg1LjA2NiA3MDMuNjkzIDYxNi43NyA3MDMuNjkzQzU4My40MTcgNjQwLjI3NyA1ODQuMzM4IDU2MC43NDUgNjAyLjgzMyA0OTIuOTI5QzYyNS41NTcgNDU4Ljg0MiA2NTguMjMxIDQzOS42NzkgNjk2LjQ5NyA0MjYuNzI4QzczMi42NyA0MzUuNzQ3IDc2OC44NDMgNDQ0Ljc2NiA4MDUuMDE2IDQ1My43ODVDODQxLjE4NSA0MTUuOTk2IDgyMC42OTUgMzY0LjA4MSA3ODEuMzUzIDM2MC45NThDNzcwLjMxNSAzMjQuNzczIDcwNS43OTIgMzE1LjM3MiA2ODMuNzg0IDM1MC4wMDVDNjU2LjI3NiAzNDMuMTQ2IDYyNi4zODIgMzY2LjMzNSA2MzAuODUyIDM5Ny40OTJDNjA0LjQ0MiA0MDguNjc1IDU4Mi4xMjYgNDIyLjgwMyA1NjMuOTA1IDQ0MS4wMjVDNTYzLjkwNSAzOTguNzY1IDU4MC43NTcgMzYyLjEyMyA2MDkuMjM1IDMzMS4wOThDNjM1LjI5OSAzMzQuNzYxIDY2MS4zNjMgMzM4LjQyNCA2ODcuNDI3IDM0Mi4wODdDNzE5LjQ0OCAzMDAuNzI1IDY5My42NDQgMjUxLjIzNSA2NTQuMTkxIDI1Mi4yNDJDNjM5LjQzMSAyMTcuNDA5IDU3NC4yNzkgMjE0LjgwNCA1NTYuMDExIDI1MS41NDhDNTM0LjQ0IDI0OC41MTYgNTEzLjMyMyAyNjMuMjczIDUwOC4xOTEgMjg0LjExNkM1MDMuNjYzIDI1Mi45NDYgNDc1LjA2MiAyMzIuNTUgNDQ2LjkwOCAyNDEuNDA3QzQyMy4xMTggMjExLjk5MSAzNTkuNzcyIDIyNy40NDYgMzUyLjM0IDI2Ny44MDFDMzIxLjU0MSAyNzIuMTMgMzAxLjYyNyAzMTEuMDYyIDMyNi42NjMgMzM5LjM5NEMzMjMuODIxIDM0MC4wMDYgMzIwLjk4NyAzNDAuOTA5IDMxOC4xOTEgMzQyLjEyM0MyOTEuNDU3IDMxNS4zNTUgMjMwLjA3MyAzMzcuMzQ3IDIyNi45IDM3OC4yNThDMTk1LjQyMyAzODYuMTA2IDE3OS42NTkgNDMwLjE1NiAyMTIuNjg5IDQ1NS4zNTVDMjUwLjk2IDQ0NS44MTIgMjg5LjIzMSA0MzYuMjcgMzI3LjUwMyA0MjYuNzI4QzM2NS43NjkgNDM5LjY3OSAzOTguNDQzIDQ1OC44NDIgNDIxLjE2NyA0OTIuOTI5QzQzOS42NjIgNTYwLjc0NSA0NDAuNTgzIDY0MC4yNzcgNDA3LjIzIDcwMy42OTNDMzM4LjkzNCA3MDMuNjkzIDI3MC42MzggNzAzLjY5MyAyMDIuMzQyIDcwMy42OTNaTTQ2MC4wOTUgNDQxLjAyNUM0NDAuMTMyIDQyMS4wNjEgNDE1LjI1NCA0MDYuMDExIDM4NS40NjEgMzk0LjM2NEMzODUuODY1IDM2Ny4xNjggMzY5LjM1OCAzNDYuNTc4IDM0OC44NjIgMzQwLjM2QzM3MC44MyAzMzcuMjczIDM5Mi43OTggMzM0LjE4NSA0MTQuNzY1IDMzMS4wOThDNDQzLjI0MyAzNjIuMTIzIDQ2MC4wOTUgMzk4Ljc2NSA0NjAuMDk1IDQ0MS4wMjVaTTUxMiA0MjEuNTZDNTA2LjkwMyAzODUuODg1IDQ5My44IDM1NC4yMTMgNDY5LjU0NSAzMjMuMzk5QzQ4MC45MDQgMzIxLjgwMyA0OTIuMjYyIDMyMC4yMDYgNTAzLjYyMSAzMTguNjFDNTA1Ljc1OCAzMTMuMjUzIDUwNy4xOTEgMzA3Ljk5NCA1MDguMDAxIDMwMi44OTRDNTA5LjA1OSAzMDcuNzQ2IDUxMC45OTcgMzEyLjcxOSA1MTMuOTU0IDMxNy43MDdDNTI3LjQ1NCAzMTkuNjA0IDU0MC45NTUgMzIxLjUwMiA1NTQuNDU1IDMyMy4zOTlDNTMwLjIgMzU0LjIxMyA1MTcuMDk3IDM4NS44ODUgNTEyIDQyMS41NloiLz48cGF0aCBpZD0icGFnZS0xIiBmaWxsPSIjRjdGM0VBIiBkPSJNMTE5LjYwOCA3NDQuMDZDMTc4Ljg5NCA3MzAuMTEgMjM0LjcwMiA3MjQuMzc4IDI4NS44NTEgNzI1LjczNEMzMzguNDgyIDcyNy4xMyAzODYuMzA0IDczNi4wMzUgNDI4LjE3IDc1MS4xODdDNDU5LjUxNCA3NjIuNTMgNDg3LjU4OCA3NzcuMzkxIDUxMiA3OTUuMjY1QzUzNi40MTIgNzc3LjM5MSA1NjQuNDg2IDc2Mi41MyA1OTUuODMgNzUxLjE4N0M2MzcuNjk2IDczNi4wMzUgNjg1LjUxOCA3MjcuMTMgNzM4LjE0OSA3MjUuNzM0Qzc4OS4yOTggNzI0LjM3OCA4NDUuMTA2IDczMC4xMSA5MDQuMzkyIDc0NC4wNkM5MjUuNTMxIDc0OS4wMzQgOTM4LjYzNiA3NzAuMjAzIDkzMy42NjIgNzkxLjM0MkM5MjguNjg4IDgxMi40ODIgOTA3LjUxOSA4MjUuNTg2IDg4Ni4zNzkgODIwLjYxMkM4MzQuMjU0IDgwOC4zNDggNzg1LjIwNCA4MDMuMTU3IDc0MC4yMzQgODA0LjM1QzY5Ni43NDUgODA1LjUwMyA2NTcuMTg2IDgxMi42MTcgNjIyLjU5MyA4MjUuMTM2QzU4OS43MTUgODM3LjAzNSA1NjEuNDM5IDg1My43ODQgNTM4Ljg5NCA4NzQuOTJDNTIzLjc2OCA4ODkuMSA1MDAuMjMyIDg4OS4xIDQ4NS4xMDYgODc0LjkyQzQ2Mi41NjEgODUzLjc4NCA0MzQuMjg1IDgzNy4wMzUgNDAxLjQwNyA4MjUuMTM2QzM2Ni44MTQgODEyLjYxNyAzMjcuMjU1IDgwNS41MDMgMjgzLjc2NiA4MDQuMzVDMjM4Ljc5NiA4MDMuMTU3IDE4OS43NDYgODA4LjM0OCAxMzcuNjIxIDgyMC42MTJDMTE2LjQ4MSA4MjUuNTg2IDk1LjMxMiA4MTIuNDgyIDkwLjMzOCA3OTEuMzQyQzg1LjM2NCA3NzAuMjAzIDk4LjQ2OSA3NDkuMDM0IDExOS42MDggNzQ0LjA2WiIvPjwvc3ZnPgo=",
-  "lastUpdated": "2026-12-21"
+  "lastUpdated": "2026-12-23"
 }
